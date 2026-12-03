@@ -26,7 +26,6 @@ Search all files for `REPLACE` (in VS Code: Ctrl+Shift+F). Every one needs your 
 | Hours `Mon–Sat 7am–7pm` | footers, contact page, schema `openingHoursSpecification` | Your real hours |
 | `REPLACE-GOOGLE-REVIEW-LINK` | home Reviews section + every footer | Your "Ask for reviews" link (step 4) |
 | `REPLACE-GOOGLE-BUSINESS-PROFILE-LINK` | home Reviews section, schema `sameAs` | Your profile's public Google Maps link |
-| "Licensed & insured" / "Satisfaction guarantee" cards | index.html, Why choose us | **Keep only if true.** Otherwise delete the card. |
 | Owner name, story, photo | about.html | Your own words |
 | Snow removal details, north Edmonton neighbourhoods, response time | services.html, index.html, contact.html | Your details |
 
