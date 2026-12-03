@@ -23,8 +23,6 @@ Search all files for `REPLACE` (in VS Code: Ctrl+Shift+F). Every one needs your 
 |---|---|---|
 | `REPLACE-YOUR-DOMAIN.ca` | every page `<head>`, index.html schema, sitemap.xml, robots.txt | Your domain, e.g. `beautifullandscaping.ca` |
 | `REPLACE@your-email.ca` / `[REPLACE] your email` | footers, contact page, schema | Your email |
-| Hours `Mon–Sat 7am–7pm` | footers, contact page, schema `openingHoursSpecification` | Your real hours |
-| `REPLACE-GOOGLE-REVIEW-LINK` | home Reviews section + every footer | Your "Ask for reviews" link (step 4) |
 | `REPLACE-GOOGLE-BUSINESS-PROFILE-LINK` | home Reviews section, schema `sameAs` | Your profile's public Google Maps link |
 | Owner name, story, photo | about.html | Your own words |
 | Snow removal details, north Edmonton neighbourhoods, response time | services.html, index.html, contact.html | Your details |
